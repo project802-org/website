@@ -110,3 +110,17 @@ p {
 .cable i:nth-child(8) {
     background: #7a4a24;
 }
+
+footer {
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 16px 24px 24px;
+    color: var(--muted);
+    font-size: 15px;
+    text-align: center;
+}
+
+footer a {
+    color: var(--accent);
+}
