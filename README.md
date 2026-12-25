@@ -9,3 +9,5 @@ The project802.org landing page
 - [GIFs](https://gifcities.org)
 - [99GIF SHOP](https://99gifshop.neocities.org)
 - [Blinking Gif Maker](https://blinkies.cafe)
+- [Blinkies](https://blinkie.world/home)
+- [Icons/Blinkies](https://neonaut.neocities.org)

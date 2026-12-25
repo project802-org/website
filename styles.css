@@ -1,95 +1,107 @@
+:root {
+    color-scheme: dark;
+    --bg: #0d1117;
+    --ink: #e8edf3;
+    --muted: #a7b2c0;
+    --line: #27303c;
+    --accent: #5aa9ff
+}
+
 * {
-    cursor: url("assets/cursor.cur"), auto;
+    box-sizing: border-box
 }
 
 body {
-    background-image: url("assets/stars.gif");
-    background-repeat: repeat;
-
-    color: white;
-
-    font-family: "Times New Roman", Times, serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    color: var(--ink);
+    font: 18px/1.7 system-ui, -apple-system, "Segoe UI", sans-serif
 }
 
-a:link,
-a:visited,
-a:hover,
-a:active {
-    color: blue;
-    /* or #0000EE for the “classic” default blue */
-    text-decoration: underline;
-    /* ensures underline for all link states */
+.cable {
+    display: flex;
+    height: 6px
 }
 
-.rainbow {
-    /* Linear-gradient with a classic rainbow */
-    background: linear-gradient(90deg,
-            red,
-            orange,
-            yellow,
-            green,
-            blue,
-            indigo,
-            violet,
-            red);
-    /* Make the gradient wide enough for smooth animation */
-    background-size: 800% 100%;
-
-    /* Show the gradient only through the text */
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
-
-    /* Slow down the movement by increasing the animation duration */
-    animation: rainbow-move 10s linear infinite;
+.cable i {
+    flex: 1
 }
 
-@keyframes rainbow-move {
-    0% {
-        background-position: 0% 0%;
-    }
-
-    100% {
-        background-position: 100% 0%;
-    }
+main {
+    width: 100%;
+    max-width: 720px;
+    margin: auto;
+    padding: 64px 24px
 }
 
-.gif-container {
-    position: relative;
-    display: inline-block;
-    /* Use inline-block or block depending on layout */
-    cursor: pointer;
-    /* Show pointer on hover */
+h1 {
+    margin: 0 0 32px;
+    font: 600 clamp(36px, 8vw, 56px)/1.1 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    letter-spacing: -.03em
 }
 
-/* Hide the tooltip text by default */
-.hover-text {
-    visibility: hidden;
-    width: 240px;
-    /* adjust width if needed */
-    background-color: yellow;
-    /* your tooltip background color */
-    color: black;
-    /* tooltip text color */
-    text-align: center;
-    padding: 6px;
-    border-radius: 4px;
-
-    /* Position the tooltip */
-    position: absolute;
-    bottom: 100%;
-    /* Show the tooltip above the GIF */
-    left: 50%;
-    transform: translateX(-10%);
-
-    /* You can add a small arrow with CSS if desired */
-    opacity: 0;
-    /* for fade-in effect */
-    transition: opacity 0.3s;
+h1 span {
+    color: var(--accent)
 }
 
-/* Show the tooltip text on hover */
-.gif-container:hover .hover-text {
-    visibility: visible;
-    opacity: 1;
+p {
+    margin: 0
+}
+
+.fact {
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 16px
+}
+
+.note {
+    align-self: flex-end;
+    margin: 6px 24px 0 0;
+    color: var(--muted);
+    font-size: 15px;
+    text-align: right
+}
+
+.note b {
+    display: block;
+    font-size: 28px;
+    line-height: 1;
+    color: var(--accent)
+}
+
+.cable i:nth-child(1) {
+    background: #fbd3a5
+}
+
+.cable i:nth-child(2) {
+    background: #f28c28
+}
+
+.cable i:nth-child(3) {
+    background: #bfe6bf
+}
+
+.cable i:nth-child(4) {
+    background: #1f6fd1
+}
+
+.cable i:nth-child(5) {
+    background: #c4dbf5
+}
+
+.cable i:nth-child(6) {
+    background: #2e9e4f
+}
+
+.cable i:nth-child(7) {
+    background: #d8c6b8
+}
+
+.cable i:nth-child(8) {
+    background: #7a4a24
 }
